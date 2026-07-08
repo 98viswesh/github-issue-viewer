@@ -77,7 +77,7 @@ const IssueRow = (props: IssueRowProps) => {
         )}
 
 
-        <Flex flex="1" direction="column" gap="1">
+        <Flex flex="1" direction="column" gap="1" maxH="0" overflow="hidden">
           <Heading as="h3" size="sm">
             <Link href={props.issue.htmlUrl} _hover={{ color: "blue.500" }}>{props.issue.title}</Link>
           </Heading>
